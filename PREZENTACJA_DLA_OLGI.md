@@ -1,6 +1,6 @@
-# Olga, mam dla Ciebie nową stronę FEGURO 🤍
+# Olga, mały świąteczny prezent dla FEGURO 🤍
 
-Hej! Przygotowałem nową wersję strony Twojego gabinetu. Jest już gotowa do obejrzenia, a zanim zastąpi obecną, chcę poznać Twoje zdanie.
+Hej! Początkowo myślałem, że nie masz strony, więc z własnej inicjatywy przygotowałem dla Ciebie taki świąteczny prezent — a przy okazji chciałem pokazać, co robię. To zupełnie niezobowiązujące: jeśli Ci się spodoba i będziesz chciała z niej skorzystać, to super, a jeśli nie, to naprawdę nic nie szkodzi.
 
 ## Co na niej znajdziesz
 
@@ -13,7 +13,7 @@ Hej! Przygotowałem nową wersję strony Twojego gabinetu. Jest już gotowa do o
 
 ## Pomysł na później: zapisy online
 
-Teraz klientki umawiają się telefonicznie i na Instagramie, i tak może zostać. Jeśli chcesz mniej odpisywać na wiadomości o wolne terminy, warto rozważyć **Fresha**:
+Teraz klientki umawiają się telefonicznie i na Instagramie, i spokojnie tak może zostać. Gdybyś kiedyś chciała mniej odpisywać na wiadomości o wolne terminy, warto rozważyć **Fresha**:
 
 - klientki same wybierają wolny termin w kalendarzu, także wieczorem i w weekend,
 - przypomnienia o wizycie wysyłają się same, a 50 SMS-ów miesięcznie jest w cenie,
@@ -21,10 +21,10 @@ Teraz klientki umawiają się telefonicznie i na Instagramie, i tak może zosta�
 
 **Ile to kosztuje?** Dla jednej osoby 29 zł netto miesięcznie (około 36 zł z VAT). Przez pierwsze 7 dni można testować za darmo, a zrezygnować można w każdej chwili. Kolejne SMS-y kosztują 10 groszy netto. Ceny sprawdziłem 22 grudnia 2026 na [stronie Fresha](https://www.fresha.com/pl/pricing).
 
-Jeśli się zdecydujesz, wystarczy, że wyślesz mi swój link do zapisów. Podpięcie go pod przycisk na stronie to dosłownie chwila.
+Gdybyś się kiedyś zdecydowała, wystarczy, że wyślesz mi swój link do zapisów. Chętnie podepnę go pod przycisk na stronie — to dosłownie chwila.
 
-## Daj znać
+## Jeśli będziesz chciała, daj znać
 
 1. Czy ceny, zabiegi i godziny otwarcia się zgadzają?
 2. Czy coś zmienić albo dopisać?
-3. Czy chcesz spróbować zapisów online, czy zostajemy przy telefonie i Instagramie?
+3. Czy chcesz spróbować zapisów online, czy wolisz zostać przy telefonie i Instagramie?
