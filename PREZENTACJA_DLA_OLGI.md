@@ -23,8 +23,6 @@ Teraz klientki umawiają się telefonicznie i na Instagramie, i spokojnie tak mo
 
 Gdybyś się kiedyś zdecydowała, wystarczy, że wyślesz mi swój link do zapisów. Chętnie podepnę go pod przycisk na stronie — to dosłownie chwila.
 
-## Jeśli będziesz chciała, daj znać
-
 1. Czy ceny, zabiegi i godziny otwarcia się zgadzają?
 2. Czy coś zmienić albo dopisać?
 3. Czy chcesz spróbować zapisów online, czy wolisz zostać przy telefonie i Instagramie?
