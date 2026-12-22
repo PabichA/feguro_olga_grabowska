@@ -1,6 +1,6 @@
-# Olga, mamy dla Ciebie nową stronę FEGURO 🤍
+# Olga, mam dla Ciebie nową stronę FEGURO 🤍
 
-Hej! Przygotowaliśmy nową wersję strony Twojego gabinetu. Jest już gotowa do obejrzenia, a zanim zastąpi obecną, chcemy poznać Twoje zdanie.
+Hej! Przygotowałem nową wersję strony Twojego gabinetu. Jest już gotowa do obejrzenia, a zanim zastąpi obecną, chcę poznać Twoje zdanie.
 
 ## Co na niej znajdziesz
 
@@ -19,11 +19,11 @@ Teraz klientki umawiają się telefonicznie i na Instagramie, i tak może zosta�
 - przypomnienia o wizycie wysyłają się same, a 50 SMS-ów miesięcznie jest w cenie,
 - nie ma prowizji od klientek, które zapiszą się z Twojego linku na stronie lub Instagramie.
 
-**Ile to kosztuje?** Dla jednej osoby 29 zł netto miesięcznie (około 36 zł z VAT). Przez pierwsze 7 dni można testować za darmo, a zrezygnować można w każdej chwili. Kolejne SMS-y kosztują 10 groszy netto. Ceny sprawdziliśmy 22 grudnia 2026 na [stronie Fresha](https://www.fresha.com/pl/pricing).
+**Ile to kosztuje?** Dla jednej osoby 29 zł netto miesięcznie (około 36 zł z VAT). Przez pierwsze 7 dni można testować za darmo, a zrezygnować można w każdej chwili. Kolejne SMS-y kosztują 10 groszy netto. Ceny sprawdziłem 22 grudnia 2026 na [stronie Fresha](https://www.fresha.com/pl/pricing).
 
-Jeśli się zdecydujesz, wystarczy, że wyślesz nam swój link do zapisów. Podpięcie go pod przycisk na stronie to dosłownie chwila.
+Jeśli się zdecydujesz, wystarczy, że wyślesz mi swój link do zapisów. Podpięcie go pod przycisk na stronie to dosłownie chwila.
 
-## Daj nam znać
+## Daj znać
 
 1. Czy ceny, zabiegi i godziny otwarcia się zgadzają?
 2. Czy coś zmienić albo dopisać?
